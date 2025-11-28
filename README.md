@@ -233,12 +233,6 @@ Orders are saved directly to database without payment processing. Payment integr
 
 ## 👥 Contributors
 
-- Your Name - Full Stack Developer
+- Manasai Stanly J - Full Stack Developer
 
-## 📄 License
 
-MIT License
-
----
-
-**Built with ❤️ for the MERN Stack E-commerce Project**
