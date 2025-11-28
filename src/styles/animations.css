@@ -1,0 +1,31 @@
+/* Marquee Animations */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-100%); }
+}
+
+@keyframes marquee2 {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(0%); }
+}
+
+.animate-marquee {
+  animation: marquee 25s linear infinite;
+}
+
+.animate-marquee2 {
+  animation: marquee2 25s linear infinite;
+}
+
+.animate-marquee-reverse {
+  animation: marquee 25s linear infinite reverse;
+}
+
+.animate-marquee2-reverse {
+  animation: marquee2 25s linear infinite reverse;
+}
+
+/* Text Outline Effect */
+.text-outline-white {
+  -webkit-text-stroke: 1px white;
+}
